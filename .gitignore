@@ -1,0 +1,13 @@
+# Maven build output
+target/
+
+# IntelliJ
+.idea/
+*.iml
+out/
+
+# Generated results
+xpaths.xlsx
+
+# Secrets
+.env
