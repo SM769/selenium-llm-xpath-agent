@@ -104,4 +104,6 @@ public class Main {
                 .findFirst()
                 .orElse(unique.get(0));
     }
+    private void sm(){
+    }
 }
